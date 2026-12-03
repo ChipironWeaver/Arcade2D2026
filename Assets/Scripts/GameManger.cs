@@ -152,7 +152,6 @@ public class GameManger : MonoBehaviourSingleton<GameManger>
         if (!_players.Contains(player)) return;
         if(_playerStatus[player])
         {
-            Debug.Log("ggrrrr");
             _activePlayerCount--;
             _playerStatus[player] = false;
         }
